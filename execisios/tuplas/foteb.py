@@ -23,21 +23,22 @@ while True:
     else:
         if perg == 1:
             print('=='*20)
-            print(f'os cinco times do topo são {top5}')
+            print(f'os cinco times do topo são {sorted(top5)}')
             print('=='*20)
         elif perg == 2:
             print('=='*20)
-            print(f'os times com mais vitorias são {vitoria}')
+            print(f'os times com mais vitorias são {sorted(vitoria)}')
             print('=='*20)
         elif perg == 3:
             print('=='*20)
-            print(f'esse são os times com mais derrotas {derrota}')
+            print(f'esse são os times com mais derrotas {sorted(derrota)}')
             print('=='*20)
         elif perg == 4:
             print('=='*20)
-            print(f'esses são os times com mais empates {empate}')
+            print(f'esses são os times com mais empates {sorted(empate)}')
             print('=='*20)
         else:
             print('Não temos essa infomação')
             
 print('Obrigado por usar este programa')
+print(f'todos os time sa serie A {sorted(braA)}')
